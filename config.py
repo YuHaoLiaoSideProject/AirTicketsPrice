@@ -23,6 +23,7 @@ ROUTES_OTHER = [
     {"route_id": "TPE-BKK", "origin": "TPE", "destination": "BKK"},  # 曼谷素萬那普
     {"route_id": "TPE-SIN", "origin": "TPE", "destination": "SIN"},  # 新加坡樟宜
     {"route_id": "TPE-KUL", "origin": "TPE", "destination": "KUL"},  # 吉隆坡
+    {"route_id": "TPE-HAN", "origin": "TPE", "destination": "HAN"},  # 河內內排
 ]
 
 # 向後相容：全航線 = 日本 + 非日本

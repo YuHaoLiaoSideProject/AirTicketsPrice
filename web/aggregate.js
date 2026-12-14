@@ -34,11 +34,12 @@
       { id: 'TPE-BKK', name: '曼谷' },
       { id: 'TPE-SIN', name: '新加坡' },
       { id: 'TPE-KUL', name: '吉隆坡' },
+      { id: 'TPE-HAN', name: '河內' },
     ],
     // 地區分群（預設值；api/index.json 帶入時會覆寫）
     REGIONS: [
       { id: 'japan', name: '日本', routes: ['TPE-NRT', 'TPE-KIX', 'TPE-FUK', 'TPE-CTS', 'TPE-HKD', 'TPE-OKA', 'TPE-NGO'] },
-      { id: 'other', name: '其他', routes: ['TPE-PUS', 'TPE-SGN', 'TPE-BKK', 'TPE-SIN', 'TPE-KUL'] },
+      { id: 'other', name: '其他', routes: ['TPE-PUS', 'TPE-SGN', 'TPE-BKK', 'TPE-SIN', 'TPE-KUL', 'TPE-HAN'] },
     ],
     // 日期範圍：僅保留「全部」，不限制週數
     RANGES: [

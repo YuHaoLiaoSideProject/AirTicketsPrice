@@ -23,6 +23,7 @@ on:
           - TPE-BKK
           - TPE-SIN
           - TPE-KUL
+          - TPE-HAN
 
 jobs:
   crawl:
